@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PLAIMANAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/all.min.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="navbar__left">
+          <div class="lang-dropdown">
+            <button class="lang-selector">TH - THB <span>▼</span></button>
+            <ul class="lang-menu">
+              <li><a href="#">US - USD</a></li>
+            </ul>
+          </div>
+        </div>
+        <ul class="navbar__menu">
+          <li><a href="#">WOMEN</a></li>
+          <li><a href="#">COLLECTIONS</a></li>
+          <li
+            class="has-mega-menu"
+            onmouseenter="
+              document.getElementById('editorial-menu').classList.add('active')
+            "
+            onmouseleave="
+              document
+                .getElementById('editorial-menu')
+                .classList.remove('active')
+            "
+          >
+            <a href="#">EDITORIAL</a>
+          </li>
+          <li><a href="#">NEWS</a></li>
+          <li><a href="#">STORIES</a></li>
+        </ul>
+        <button
+          class="hamburger"
+          onclick="toggleMobileMenu()"
+          id="hamburger-btn"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <div class="navbar__right">
+          <a href="#" class="sign-in">SIGN IN</a>
+          <button class="cart-btn">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <!-- LOGO SECTION -->
+    <section class="logo-section">
+      <h1 class="logo-text">PLAIMANAS</h1>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section class="video-section">
+      <video
+        src="assets/video/mockup_video576.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+      ></video>
+    </section>
+
+    <section class="product-section">
+      <div class="product-wrapper">
+        <img
+          src="assets/image/7b6529a12a4f5ab332188c7dac157175d7d93817.jpg"
+          alt="product"
+          class="product-img"
+        />
+
+        <div class="product-badge-wrap">
+          <span class="product-badge">NEW</span>
+        </div>
+      </div>
+      <div class="product-info">
+        <h2 class="product-title">Sed egestas, nibh a condimentum imperdiet</h2>
+        <p class="product-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie
+          quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+    </section>
+
+    <section class="bestseller-section">
+      <div class="bestseller-wrapper">
+        <video
+          src="assets/video/DTS_THE_LEADER_Joey_Bania_Clips_ID10.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          class="bestseller-video"
+        ></video>
+
+        <div class="bestseller-badge-wrap">
+          <span class="bestseller-badge">BESTSELLER</span>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h2 class="product-title">Sed egestas, nibh a condimentum imperdiet</h2>
+        <p class="product-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie
+          quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+    </section>
+
+    <section class="collection-section">
+      <div class="collection-wrapper">
+        <img
+          class="collection-img"
+          src="assets/image/c6b2c87677418227a1bb072efb7bec28f1a54014.jpg"
+          alt="collection 01"
+        />
+
+        <!-- Video hover -->
+        <video
+          class="collection-video"
+          src="assets/video/DTS_THE_LEADER_Joey_Bania_Clips_ID11.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+
+        <span class="collection-badge">COLLECTION 01</span>
+      </div>
+    </section>
+
+    <section class="collections-grid">
+      <!-- COLLECTION 02 -->
+      <div class="collection-item">
+        <img
+          class="collection-img collection-img--default"
+          src="assets/image/02.jpg"
+          alt="collection 02"
+        />
+        <img
+          class="collection-img collection-img--hover"
+          src="assets/image/hover-02-03.jpg"
+          alt="collection 02 hover"
+        />
+        <span class="collection-badge">
+          <span class="badge-default">COLLECTION 02</span>
+          <span class="badge-hover">COLLECTION 02</span>
+        </span>
+      </div>
+
+      <!-- COLLECTION 03 -->
+      <div class="collection-item">
+        <img
+          class="collection-img collection-img--default"
+          src="assets/image/03.jpg"
+          alt="collection 03"
+        />
+        <img
+          class="collection-img collection-img--hover"
+          src="assets/image/hover-02-03.jpg"
+          alt="collection 03 hover"
+        />
+        <span class="collection-badge">
+          <span class="badge-default">COLLECTION 03</span>
+          <span class="badge-hover">COLLECTION 03</span>
+        </span>
+      </div>
+    </section>
+
+    <section class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <!-- รอบที่ 1 -->
+          <span class="marquee-arrow">←</span>
+          <span class="marquee-text">BEST SELLING</span>
+          <span class="marquee-arrow">→</span>
+          <span class="marquee-text">NEW ARRIVAL</span>
+          <!-- รอบที่ 2 (copy เหมือนกัน) -->
+          <span class="marquee-arrow">←</span>
+          <span class="marquee-text">BEST SELLING</span>
+          <span class="marquee-arrow">→</span>
+          <span class="marquee-text">NEW ARRIVAL</span>
+
+          <!-- รอบที่ 3 (copy เหมือนกัน) -->
+          <span class="marquee-arrow">←</span>
+          <span class="marquee-text">BEST SELLING</span>
+          <span class="marquee-arrow">→</span>
+          <span class="marquee-text">NEW ARRIVAL</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section">
+      <div class="info-item">
+        <h3 class="info-title">WORLDWIDE SHIPPING</h3>
+        <p class="info-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie
+          quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+
+      <div class="info-item">
+        <h3 class="info-title">CUSTOMER SERVICE</h3>
+        <p class="info-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie
+          quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+
+      <div class="info-item">
+        <h3 class="info-title">SECURE PAYMENT</h3>
+        <p class="info-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie
+          quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <!-- Header -->
+      <div class="faq-header">
+        <h2 class="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
+        <p class="faq-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo.
+        </p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="faq-tabs">
+        <button class="faq-tab">ORDERS</button>
+        <button class="faq-tab">SHIPPING</button>
+        <button class="faq-tab active">RETURNS & EXCHANGES</button>
+        <button class="faq-tab">SIZING & PRODUCTS</button>
+      </div>
+
+      <!-- Accordion -->
+      <div class="faq-list">
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span>WHAT IS YOUR RETURN POLICY?</span>
+            <i class="fa-solid fa-chevron-up"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Items can be returned within 14 days of receipt, provided they are
+              unworn, unwashed, and in original condition with tags attached.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>CAN I EXCHANGE FOR A DIFFERENT SIZE?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Yes, exchanges are available within 14 days of receipt for a
+              different size, subject to availability.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>ARE SALE ITEMS REFUNDABLE?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Sale items are final sale and cannot be returned or exchanged.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="inquiry-section">
+      <!-- Left -->
+      <div class="inquiry-left">
+        <h2 class="inquiry-title">MAKE AN INQUIRY</h2>
+        <p class="inquiry-desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo.
+        </p>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="inquiry-right">
+        <!-- Radio -->
+        <div class="inquiry-radio-group">
+          <label class="radio-label">
+            <input type="radio" name="type" value="onsite" checked />
+            <span>Onsite</span>
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="type" value="hybrid" />
+            <span>Hybrid</span>
+          </label>
+        </div>
+
+        <!-- Fields Row 1 -->
+        <div class="inquiry-row">
+          <div class="inquiry-field">
+            <input type="text" placeholder="Full name*" />
+          </div>
+          <div class="inquiry-field">
+            <label class="field-label">Email*</label>
+            <input type="email" placeholder="Plaimanas@gmail.com" />
+          </div>
+        </div>
+
+        <!-- Fields Row 2 -->
+        <div class="inquiry-row">
+          <div class="inquiry-field">
+            <input type="tel" placeholder="Phone Number*" />
+          </div>
+          <div class="inquiry-field">
+            <select>
+              <option value="" disabled selected>Select Subject*</option>
+              <option>General Inquiry</option>
+              <option>Order Issue</option>
+              <option>Returns</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Checkbox -->
+        <div class="inquiry-checkbox">
+          <input type="checkbox" id="terms" />
+          <label for="terms">I agree to all terms & conditions</label>
+        </div>
+
+        <!-- Submit -->
+        <button class="inquiry-btn">SEND</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <!-- Top: Links + Newsletter -->
+      <div class="footer-top">
+        <div class="footer-col">
+          <h4 class="footer-heading">ABOUT</h4>
+          <ul class="footer-links">
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Editorial</a></li>
+            <li><a href="#">Stories</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">HELP</h4>
+          <ul class="footer-links">
+            <li><a href="#">Payment Notification</a></li>
+            <li><a href="#">Customer Service</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">SOCIAL</h4>
+          <ul class="footer-links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">LEGAL</h4>
+          <ul class="footer-links">
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookies Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h4 class="footer-heading">NEWSLETTER</h4>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Email" />
+            <button>SUBSCRIBE</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom: Copyright -->
+      <div class="footer-bottom">
+        <span class="footer-copy">©PLAIMANAS</span>
+        <span class="footer-credit">Web by ::*</span>
+      </div>
+    </footer>
+    <div
+      class="mega-menu"
+      id="editorial-menu"
+      onmouseenter="this.classList.add('active')"
+      onmouseleave="this.classList.remove('active')"
+    >
+      <div class="mega-menu__inner">
+        <h2 class="mega-menu__title">EDITORIAL</h2>
+        <ul class="mega-menu__list">
+          <li><a href="#">Feature Stories</a></li>
+          <li><a href="#">Behind the Brand</a></li>
+          <li><a href="#">Season Highlights</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu__top">
+        <span class="mobile-menu__lang">TH - THB ▾</span>
+        <button class="mobile-menu__close" onclick="toggleMobileMenu()">
+          ✕
+        </button>
+        <div class="mobile-menu__actions">
+          <a href="#">SIGN IN</a>
+          <button class="cart-btn">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-menu__nav">
+        <ul>
+          <li><a href="#">WOMEN</a></li>
+          <li><a href="#">COLLECTIONS</a></li>
+          <li>
+            <a href="#"
+              >EDITORIAL
+              <i class="fa-solid fa-caret-down" style="font-size: 10px"></i
+            ></a>
+          </li>
+          <li><a href="#">NEWS</a></li>
+          <li><a href="#">STORIES</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu__logo">
+        <span>PLAIMANAS</span>
+      </div>
+    </div>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
